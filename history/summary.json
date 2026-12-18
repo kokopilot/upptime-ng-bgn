@@ -22,19 +22,18 @@
     "url": "https://ng-bgn.onrender.com/",
     "icon": "https://icons.duckduckgo.com/ip3/ng-bgn.onrender.com.ico",
     "slug": "ng-bgn",
-    "status": "down",
-    "uptime": "98.43%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "97.18%",
-    "time": 12931,
-    "timeDay": 8700,
-    "timeWeek": 20637,
-    "timeMonth": 18810,
-    "timeYear": 13535,
+    "status": "up",
+    "uptime": "98.41%",
+    "uptimeDay": "85.06%",
+    "uptimeWeek": "97.87%",
+    "uptimeMonth": "99.51%",
+    "uptimeYear": "97.15%",
+    "time": 12934,
+    "timeDay": 13545,
+    "timeWeek": 20925,
+    "timeMonth": 18948,
+    "timeYear": 13572,
     "dailyMinutesDown": {
-      "2026-02-19": 56,
       "2026-02-20": 280,
       "2026-02-21": 71,
       "2026-02-22": 34,
@@ -88,7 +87,8 @@
       "2026-07-01": 152,
       "2026-06-30": 1,
       "2026-08-20": 79,
-      "2026-10-14": 165
+      "2026-10-14": 165,
+      "2026-12-18": 215
     }
   }
 ]
